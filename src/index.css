@@ -1,0 +1,159 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --color-ivory: #FAF7F2;
+  --color-parchment: #F3EFE7;
+  --color-linen: #ECE6DA;
+  --color-sage: #3F5B4B;
+  --color-sage-hover: #31493B;
+  --color-sage-soft: #E7EDE8;
+  --color-brass: #A68653;
+  --color-ink: #24201C;
+  --color-ink-muted: #5C544B;
+}
+
+@layer base {
+  html, body, #root {
+    height: 100%;
+    font-family: var(--font-sans);
+    color: #24201C;
+    background-color: #F3EFE7;
+  }
+
+  button, a, input, textarea, select {
+    outline-color: #3F5B4B;
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.paper-grain {
+  background-color: #FAF7F2;
+  background-image:
+    radial-gradient(rgba(36, 32, 28, 0.024) 0.7px, transparent 0.7px),
+    radial-gradient(rgba(130, 114, 92, 0.026) 0.7px, transparent 0.7px);
+  background-size: 18px 18px;
+  background-position: 0 0, 9px 9px;
+}
+
+.ruled-paper {
+  background-image:
+    linear-gradient(to bottom, transparent 31px, rgba(132, 118, 98, 0.17) 32px);
+  background-size: 100% 32px;
+  line-height: 32px;
+}
+
+.dot-paper {
+  background-image:
+    radial-gradient(rgba(110, 98, 82, 0.24) 1px, transparent 1px);
+  background-size: 24px 24px;
+  line-height: 30px;
+}
+
+.plain-paper {
+  background-image: none;
+  line-height: 30px;
+}
+
+.book-shadow {
+  box-shadow:
+    0 28px 56px -18px rgba(34, 27, 20, 0.26),
+    0 12px 24px -10px rgba(34, 27, 20, 0.14),
+    0 2px 6px rgba(34, 27, 20, 0.08);
+}
+
+.page-crease-left {
+  background: linear-gradient(
+    to left,
+    rgba(36, 29, 22, 0.12) 0%,
+    rgba(36, 29, 22, 0.035) 14px,
+    rgba(250, 247, 242, 0) 48px
+  );
+}
+
+.page-crease-right {
+  background: linear-gradient(
+    to right,
+    rgba(36, 29, 22, 0.12) 0%,
+    rgba(36, 29, 22, 0.035) 14px,
+    rgba(250, 247, 242, 0) 48px
+  );
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(110, 100, 86, 0.28);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(110, 100, 86, 0.48);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Official Google Sign-In Material button styling */
+.gsi-material-button {
+  user-select: none;
+  background-color: #ffffff;
+  border: 1px solid #d4ccc0;
+  border-radius: 10px;
+  box-sizing: border-box;
+  color: #24201c;
+  cursor: pointer;
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  font-size: 14px;
+  height: 44px;
+  font-weight: 500;
+  padding: 0 18px;
+  transition: background-color 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.gsi-material-button:hover:not(:disabled) {
+  background-color: #faf7f2;
+  border-color: #b8ae9f;
+  box-shadow: 0 2px 8px rgba(36, 32, 28, 0.08);
+}
+.gsi-material-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.gsi-material-button-icon {
+  height: 18px;
+  width: 18px;
+  flex-shrink: 0;
+}

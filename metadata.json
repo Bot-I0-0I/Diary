@@ -1,0 +1,6 @@
+{
+  "name": "PastelPage",
+  "description": "Private, local-first 3D diary with client-side encryption, biometric unlock, interactive page turns, mood streaks, doodles, voice notes, on-device AI, and optional Google Tasks.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
